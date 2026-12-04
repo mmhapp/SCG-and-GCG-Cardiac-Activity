@@ -1,8 +1,8 @@
-Mekaaniset sydänsignaalit – SCG and GCG
+# SCG and GCG Cardiac Activity
 
-! Sydämen mekaaninen aktiivisuus (mechanical cardiac signals tai cardiac mechanical activity): erotuksena sähköisistä signaaleista (kuten EKG:stä) ja optisista signaaleista (kuten PPG:stä).
+---
 
-! biosignaalirepoon: sähköinen, optinen, mekaaninen signaali
+## Heart Rate from Mechanic Cardiovascular Biosignals
 
-Data – harjoitustyö 4 heart rate from scg and gcg
-SCG - biosignaalireposta
+Data – harjoitustyö 4: heart rate from scg and gcg
+SCG - biosignaalireposta: processing
